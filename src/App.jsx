@@ -13,7 +13,7 @@ import PaccoManufacturing from "./components/pages/PaccoManufacturing copy";
 import ScrollToTop from "./components/ScrollToTop";
 import RndMain from "./components/pages/rnd/RndMain";
 import MMMain from "./MMGP-35Y/MMMain";
-import SashMain from "./Sash/SashMain";
+import SashMain from "./sash/SashMain";
 import MarutiiMain from "./marutiii/MarutiiMain";
 import MMMMain from "./MM-3720-G/MMMMain";
 import Worldpac from "./worldpac/Wordpac";
