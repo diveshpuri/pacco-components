@@ -1,10 +1,15 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.join(__dirname, 'dist');
+
+if (!fs.existsSync(path.join(distDir, 'index.html'))) {
+  execSync('npm run build', { cwd: __dirname, stdio: 'inherit' });
+}
 
 const mimeTypes = {
   '.html': 'text/html; charset=utf-8',
@@ -89,6 +94,6 @@ const server = http.createServer((req, res) => {
 });
 
 const port = process.env.PORT || 3000;
-server.listen(port, '0.0.0.0', () => {
+server.listen(port, () => {
   console.log(`Server listening on port ${port}`);
 });
