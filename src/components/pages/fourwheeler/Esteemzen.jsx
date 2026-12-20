@@ -44,7 +44,7 @@ const Esteemzen = () => {
       {/* Heading */}
       <div className="text-center mb-12">
         <h2 className="text-xl md:text-2xl font-bold text-gray-800 mt-6 font-sans">
-          Esteem & Zen (Maruti)
+          For Esteem & Zen (Maruti)
         </h2>
         <div className="w-64 h-[2px] bg-blue-600 mx-auto mt-1"></div>
       </div>

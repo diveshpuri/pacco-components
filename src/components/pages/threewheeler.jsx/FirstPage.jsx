@@ -2,10 +2,10 @@ import React from "react";
 
 const twoWheelerData = [
   {
-    brand: " TVS Autorickshaws",
+    brand: "For TVS Autorickshaws",
     products: [
       {
-        title: "TVS Autorickshaws  ",
+        title: "For TVS Autorickshaws",
         image: "/Carburetor/three wheeler tvs p206/TVS King.png",
         details: ["Classic 350", "Venturi Ø26 mm"],
         link: "/three-wheeler/tvs-autorickshaws",

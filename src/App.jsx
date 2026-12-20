@@ -88,6 +88,7 @@ function App() {
         />
         <Route path="/plunger-diaphragm" element={<Plunger />} />
         <Route path="/fuel-pumps-1" element={<Machnical />} />
+        <Route path="/carburetorsrebuildkit/export" element={<CctMain />} />
         <Route path="/carburetorsrebuildkit/cct" element={<CctMain />} />
         <Route path="/electronic-pump" element={<Electronical />} />
         <Route
@@ -110,7 +111,7 @@ function App() {
         <Route path="/products/fuel-management" element={<FuelManagement />} />
         <Route path="/carburetors/cct" element={<CctMain />} />
         <Route path="/carburetors/sash-auto" element={<SashMain />} />
-        <Route path="/carburetors/world-pac" element={<Worldpac />} />
+        <Route path="/carburetors/world-pac" element={<CctMain />} />
         <Route path="/carburetors/mm-3720-g" element={<MMMMain />} />
         <Route
           path="/carburetors/maruti-car-carburetor-rebuild-kit"

@@ -32,7 +32,7 @@ const Machnical6 = () => {
       {/* Heading */}
       <div className="text-center mb-12">
         <h2 className="text-xl md:text-2xl font-bold text-gray-800 mt-6 font-sans">
-          FP-1094 Hindustan Tracker
+          FP-1094 For Hindustan Tracker
         </h2>
         <div className="w-72 h-[2px] bg-blue-600 mx-auto mt-1"></div>
       </div>

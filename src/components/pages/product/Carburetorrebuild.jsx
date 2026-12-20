@@ -4,7 +4,7 @@ import ProductWithoutButton from "./ProductWithoutButton";
 
 const productData = [
   {
-    title: "Maruti",
+    title: "For Maruti",
     image: "/Car Rebuild Kit/Maruti Car Carburetor Rebuild Kit/PAC-34/p-34.png",
     link: "/carburetors/maruti-car-carburetor-rebuild-kit",
     hasButton: true,
@@ -16,9 +16,9 @@ const productData = [
     hasButton: true,
   },
   {
-    title: "CCT",
+    title: "Carburetor Repair Kit for Export",
     image: "/Car Rebuild Kit/CCT/BK-123V/__ART2692-copy.png",
-    link: "/carburetorsrebuildkit/cct",
+    link: "/carburetorsrebuildkit/export",
     hasButton: true,
   },
   {
@@ -41,12 +41,7 @@ const productData = [
     image: "/Car Rebuild Kit/MM-3578/__ART3046-copy.png",
     hasButton: false,
   },
-  {
-    title: "WP Series",
-    image: "/Car Rebuild Kit/World PAC/3276.05 A/__ART2809-copy.png",
-    link: "/carburetors/world-pac",
-    hasButton: true,
-  },
+
   {
     title: "KP-1PP Pilot Jet Kit",
     image: "/Car Rebuild Kit/KP-1PP/__ART3036-copy.png",
@@ -88,7 +83,7 @@ const formatTitle = (title) => {
 };
 
 const Carburetorrebuild = () => {
-  const priorityTitles = ["Maruti", "Marvel Series", "CCT", "WP Series"];
+  const priorityTitles = ["For Maruti", "Marvel Series", "Carburetor Repair Kit for Export"];
 
   // Helper jo safe encoded image aur formatted title attach karta hai
   const prepareProduct = (p) => ({
@@ -132,7 +127,7 @@ const Carburetorrebuild = () => {
 
         {/* Section 1: Main Products (Maruti, Marvel Series, CCT, WP Series) */}
         {orderedFirst.length > 0 && (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 mb-16 items-stretch">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 mb-16 items-stretch">
             {orderedFirst.map((item, idx) => (
               <div key={idx} className="w-full flex justify-center">
                 <ProductWithButton item={item} />
@@ -143,7 +138,7 @@ const Carburetorrebuild = () => {
 
         {/* Section 2: Other Products With Button */}
         {remainingWithButton.length > 0 && (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 mb-16 items-stretch">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 mb-16 items-stretch">
             {remainingWithButton.map((item, idx) => (
               <div key={idx} className="w-full flex justify-center">
                 <ProductWithButton item={item} />

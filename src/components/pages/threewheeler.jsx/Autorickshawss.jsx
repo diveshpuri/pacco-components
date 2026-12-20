@@ -2,7 +2,7 @@ import React from "react";
 
 const twoWheelerData = [
   {
-    brand: "TVS Autorickshaws",
+    brand: "For TVS Autorickshaws",
     products: [
       {
         title: "TVS Autorickshaw Model 1",

@@ -231,7 +231,7 @@ const FirstPage = () => {
       <div className="w-full mx-auto">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-gray-900">
-            Maruti Car Rebuilding Kit
+            For Maruti Car Rebuilding Kit
           </h2>
           <div className="w-60 h-1 bg-blue-600 mx-auto mt-2"></div>
         </div>

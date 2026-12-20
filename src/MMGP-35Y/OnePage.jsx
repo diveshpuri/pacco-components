@@ -116,7 +116,7 @@ const OnePage = () => {
     <section className="py-16 px-4 bg-gray-50">
       <div className="w-full mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-gray-900">Maruti Gasket Kit</h2>
+          <h2 className="text-3xl font-bold text-gray-900">For Maruti Gasket Kit</h2>
           <div className="w-24 h-1 bg-blue-600 mx-auto mt-2"></div>
         </div>
 

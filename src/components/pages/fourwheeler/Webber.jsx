@@ -36,7 +36,7 @@ const Webber = () => {
       {/* Heading */}
       <div className="text-center mb-12">
         <h2 className="text-xl md:text-2xl font-bold text-gray-800 mt-6 font-sans">
-          Weber DGEV Ø 32/36 Electric Choke
+          For Weber DGEV Ø 32/36 Electric Choke
         </h2>
         <div className="w-96 h-[2px] bg-blue-600 mx-auto mt-1"></div>
       </div>

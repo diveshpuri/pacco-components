@@ -2,7 +2,7 @@ import React from "react";
 
 const twoWheelerData = [
   {
-    brand: "Bajaj (KB4S)",
+    brand: "For Bajaj (KB4S)",
     products: [
       {
         title: "Bajaj Carburetor Model 1",
@@ -20,7 +20,7 @@ const twoWheelerData = [
       },   ],
   },
   {
-    brand: "Bajaj pulsar 180 CC",
+    brand: "For Bajaj pulsar 180 CC",
     products: [
       {
         title: "Bajaj pulsar 180 CC",
@@ -46,7 +46,7 @@ const twoWheelerData = [
     ],
   },
   {
-    brand: "Yamaha RX100",
+    brand: "For Yamaha RX100",
     products: [
       {
         title: "Yamaha Model 1",
@@ -65,7 +65,7 @@ const twoWheelerData = [
     ],
   },
   {
-    brand: "Luna Moped",
+    brand: "For Luna Moped",
     products: [
       {
         title: "Luna Moped",
@@ -91,7 +91,7 @@ const twoWheelerData = [
     ],
   },
   {
-    brand: "P-39 Bajaj LML ",
+    brand: "P-39 For Bajaj LML",
     products: [
       {
         title: "Bajaj LML",
@@ -110,7 +110,7 @@ const twoWheelerData = [
     ],
   },
   {
-    brand: " Twin Yamaha 350 CC (YR/YL)",
+    brand: "For Twin Yamaha 350 CC (YR/YL)",
     products: [
       {
         title: "ROYAL ENFIELD 350 CC",
@@ -130,7 +130,7 @@ const twoWheelerData = [
   },
 
   {
-    brand: " Royal Enfield 350 CC (Manual Choke)",
+    brand: "For Royal Enfield 350 CC (Manual Choke)",
     products: [
       {
         title: "Royal Enfield Model 1",
@@ -153,7 +153,7 @@ const twoWheelerData = [
     ],
   },
   {
-    brand: " Royal Enfield CV Carburetor",
+    brand: "For Royal Enfield CV Carburetor",
     products: [
       {
         title: "Bajaj pulsar 180 CC",
@@ -174,7 +174,7 @@ const twoWheelerData = [
   },
 
   // {
-  //   brand: " Royal Enfield CV Carburetor",
+  //   brand: "For Royal Enfield CV Carburetor",
   //   products: [
   //     {
   //       title: "Royal Enfield Model 1",
@@ -193,7 +193,7 @@ const twoWheelerData = [
   //   ],
   // },
   {
-    brand: " Harley Davidson",
+    brand: "For Harley Davidson",
     products: [
       {
         title: " Harley Davidson",
@@ -217,7 +217,7 @@ const twoWheelerData = [
     ],
   },
   {
-    brand: " Yezdi",
+    brand: "For Yezdi",
     products: [
       {
         title: "Royal Enfield Model 1",
@@ -240,7 +240,7 @@ const twoWheelerData = [
     ],
   },
   {
-    brand: "  Rajdoot ",
+    brand: "For Rajdoot",
     products: [
       {
         title: "Royal Enfield Model 1",
@@ -263,7 +263,7 @@ const twoWheelerData = [
     ],
   },
   {
-    brand: "Honda Activa",
+    brand: "For Honda Activa",
     products: [
       {
         title: "Yezdi & Rajdoot",
@@ -290,7 +290,7 @@ const twoWheelerData = [
     ],
   },
   {
-    brand: "TVS FIERO F2",
+    brand: "For TVS FIERO F2",
     products: [
       {
       

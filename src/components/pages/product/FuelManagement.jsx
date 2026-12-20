@@ -34,7 +34,7 @@ const fuelData = [
   },
   {
     id: "body-regulator",
-    title: "Body Regulator & Child Parts(NGVI)",
+    title: "Body Regulator & Casting Child Parts",
     link: "/products/body-regulator-assembly",
     image: "/fuel management/body/1.png",
     details: [

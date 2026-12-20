@@ -3,15 +3,15 @@ import FirstPage from "./FirstPage";
 
 const twoWheelerData = [
   {
-    brand: "Bajaj Autorickshaws & TVS Autorickshaws",
+    brand: "For Bajaj Autorickshaws & For TVS Autorickshaws",
     products: [
       {
-        title: "Bajaj Autorickshaws (LPG)",
+        title: "For Bajaj Autorickshaws (LPG)",
         image: "/Carburetor/three wheeler tvs p206/1.png",
         link: "/three-wheeler/bajajautorickshaws(LPG)",
       },
       {
-        title: "Bajaj Autorickshaws (Petrol/CNG)",
+        title: "For Bajaj Autorickshaws (Petrol/CNG)",
         image: "/Carburetor/three wheeler tvs p206/bajaj autorickshaw cng/1.png",
         link: "/three-wheeler/bajajautorickshaws(Petrol/CNG)",
       },

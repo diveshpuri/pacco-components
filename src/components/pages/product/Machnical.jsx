@@ -39,7 +39,7 @@ const Machnical = () => {
         {/* Heading */}
         <div className="text-center mb-12">
           <h2 className="text-xl md:text-2xl font-bold text-gray-800 mt-6 font-sans">
-            FP 1003 Willy Jeep
+            FP 1003 For Willy Jeep
           </h2>
           <div className="w-52 h-[2px] bg-blue-600 mx-auto mt-1"></div>
         </div>

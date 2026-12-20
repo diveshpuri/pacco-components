@@ -53,7 +53,7 @@ const FirstPage = () => {
         </h1>
         <div className="w-20 h-1 bg-blue-600 mx-auto mt-2"></div>
         <h2 className="text-xl md:text-2xl font-bold text-gray-800 mt-6 font-sans">
-          Maruti 800 CC
+          For Maruti 800 CC
         </h2>
 
         <div className="w-40 h-[2px] bg-blue-600 mx-auto mt-1"></div>

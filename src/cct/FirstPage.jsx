@@ -231,6 +231,66 @@ const twoWheelerData = [
 
  
  
+  {
+    brand: "3276.05 A ",
+    products: [
+      {
+        title: "3276.05 A 1",
+        image: "/Car Rebuild Kit/World PAC/3276.05 A/__ART2809-copy.png",
+        link: "/two-wheeler/enfield1",
+      },
+      {
+        title: "3276.05 A 2",
+        image: "/Car Rebuild Kit/World PAC/3276.05 A/__ART2811-copy.png",
+        link: "/two-wheeler/enfield1",
+      },
+    ],
+  },
+  {
+    brand: "37.05 A",
+    products: [
+      {
+        title: "37.05 A 1",
+        image: "/Car Rebuild Kit/World PAC/WP-37.05A/__ART2784-copy.png",
+        link: "/two-wheeler/enfield1",
+      },
+      {
+        title: "37.05 A 2",
+        image: "/Car Rebuild Kit/World PAC/WP-37.05A/__ART2785-copy.png",
+        link: "/two-wheeler/enfield1",
+      },
+    ],
+  },
+  {
+    brand: "40.05 A",
+    products: [
+      {
+        title: "40.05 A 1",
+        image: "/Car Rebuild Kit/World PAC/WP-40.05A/__ART2800-copy.png",
+        link: "/two-wheeler/enfield1",
+      },
+      {
+        title: "40.05 A 2",
+        image: "/Car Rebuild Kit/World PAC/WP-40.05A/__ART2807-copy.png",
+        link: "/two-wheeler/enfield1",
+      },
+    ],
+  },
+  {
+    brand: "46.05 A",
+    products: [
+      {
+        title: "46.05 A 1",
+        image: "/Car Rebuild Kit/World PAC/WP-46.05 A/__ART2790-copy.png",
+        link: "/two-wheeler/enfield1",
+      },
+      {
+        title: "46.05 A 2",
+        image: "/Car Rebuild Kit/World PAC/WP-46.05 A/__ART2793-copy.png",
+        link: "/two-wheeler/enfield1",
+      },
+    ],
+  },
 ];
 
 // Helper: Wrap numbers in font-sans span
@@ -267,7 +327,7 @@ const FirstPage = () => {
     <section className="py-12 px-4 bg-gray-50">
       <div className="w-full mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-gray-900">CCT</h2>
+          <h2 className="text-3xl font-bold text-gray-900">Carburetor Repair Kit for Export</h2>
           <div className="w-24 h-1 bg-blue-600 mx-auto mt-2"></div>
         </div>
 

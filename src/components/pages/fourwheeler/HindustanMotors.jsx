@@ -54,7 +54,7 @@ const HindustanMotors = () => {
        
    
         <h2 className="text-xl md:text-2xl font-bold text-gray-800 mt-6 font-sans">
-        Hindustan Motors/Contessa 
+        For Hindustan Motors/Contessa 
 
         </h2>
         <div className="w-80 h-[2px] bg-blue-600 mx-auto mt-1"></div>

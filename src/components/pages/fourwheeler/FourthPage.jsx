@@ -61,7 +61,7 @@ const FourthPage = () => {
       {/* Heading */}
       <div className="text-center mb-12">
         <h2 className="text-xl md:text-2xl font-bold text-gray-800 mt-6 font-sans">
-          Maruti 800 CC For AC Model
+          For Maruti 800 CC For AC Model
         </h2>
 
         <div className="w-96 h-[2px] bg-blue-600 mx-auto mt-1"></div>

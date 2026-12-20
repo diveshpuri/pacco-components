@@ -2,7 +2,7 @@ import React from "react";
 
 const twoWheelerData = [
   {
-    brand: "Bajaj Autorickshaws (LPG)",
+    brand: "For Bajaj Autorickshaws (LPG)",
     products: [
       {
     

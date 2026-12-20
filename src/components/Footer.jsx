@@ -335,6 +335,9 @@ const Footer = () => {
             Monto Motors Ltd.® is a registered trademark. OEM logos and
             component designations belong to their respective holders.
           </p>
+          <p className="mt-1">
+            Disclaimer: Trademark, Trademark and model numbers are used for product description purpose only!
+          </p>
         </div>
       </footer>
 

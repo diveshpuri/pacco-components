@@ -56,7 +56,7 @@ const AboutUs = () => {
             <div className="flex flex-col items-center justify-center">
               <div className="h-[280px] lg:h-[460px] w-full relative overflow-hidden">
                 <img
-                  src="/images/chand mehta.webp"
+                  src="/images/chand-mehta.jpg"
                   alt="PACCO Founder Late Mr. Chand Mehta"
                   loading="lazy"
                   className="w-full h-full object-contain"
