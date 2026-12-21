@@ -1,5 +1,6 @@
 
-import React, { useRef, useState, lazy, Suspense, useEffect } from "react";
+import React, { useRef, useState, lazy, Suspense } from "react";
+import { Link } from "react-router-dom";
 import { FaVolumeMute, FaVolumeUp } from "react-icons/fa";
 
 // Below-the-fold components ko lazy load karein
@@ -12,17 +13,6 @@ const Home = () => {
   const videoRef = useRef(null);
 
   const [isAudioPlaying, setIsAudioPlaying] = useState(false);
-  const [isVideoLoaded, setIsVideoLoaded] = useState(false);
-  const [showBannerText, setShowBannerText] = useState(true);
-
-  // Banner text ko starting mein ek baar show karke hide karna
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setShowBannerText(false);
-    }, 4000);
-
-    return () => clearTimeout(timer);
-  }, []);
 
   const toggleAudio = () => {
     if (videoRef.current) {
@@ -45,17 +35,8 @@ const Home = () => {
         {/* Banner Video Section */}
         <section
           aria-label="Hero Banner"
-          className="relative w-full h-[180px] md:h-[650px] overflow-hidden bg-slate-900"
+          className="relative w-full h-[240px] md:h-[650px] overflow-hidden bg-slate-900"
         >
-
-          {/* Poster Image */}
-          {!isVideoLoaded && (
-            <img
-              src="/images/bannerr.png"
-              alt="Banner Loading"
-              className="absolute inset-0 w-full h-full object-cover object-bottom z-0"
-            />
-          )}
 
           {/* Main Auto-playing Banner Video */}
           <video
@@ -65,11 +46,9 @@ const Home = () => {
             muted
             playsInline
             preload="auto"
-            onLoadedData={() => setIsVideoLoaded(true)}
+            poster="/images/hero-poster.jpg"
             onError={(e) => console.error("Video Load Error:", e)}
-            className={`w-full h-full object-cover object-bottom transition-opacity duration-500 ${
-              isVideoLoaded ? "opacity-100" : "opacity-0"
-            }`}
+            className="w-full h-full object-cover object-bottom"
           >
             <source src="/videos/banner.mp4" type="video/mp4" />
             Your browser does not support the video tag.
@@ -85,29 +64,17 @@ const Home = () => {
             {isAudioPlaying ? <FaVolumeUp /> : <FaVolumeMute />}
           </button>
 
-          {/* SEO Text Overlay */}
-          <div
-            className={`absolute inset-0 flex flex-col justify-center items-center text-center px-4 pointer-events-none z-10 transition-all duration-1000 ${
-              showBannerText
-                ? "opacity-100 visible"
-                : "opacity-0 invisible"
-            }`}
-          >
-            {/* H1 for SEO */}
-            <h1 className="text-blue-500 text-xl md:text-5xl font-extrabold mb-4 drop-shadow-md">
+          <div className="absolute inset-0 flex flex-col justify-center items-center text-center px-4 bg-black/40 z-10">
+            <h1 className="text-white text-lg md:text-5xl font-extrabold mb-2 md:mb-4 drop-shadow-md">
               Fueling Efficiency. Igniting Performance.
             </h1>
-
-            <p className="hidden md:block text-white text-sm md:text-xl max-w-2xl drop-shadow">
+            <p className="hidden md:block text-white md:text-xl max-w-2xl mb-6">
               Manufacturing Precision-engineered automotive components for OEM, Tier-1 Suppliers, and global aftermarket customers.
             </p>
+            <Link to="/contact" className="rounded bg-blue-700 px-4 py-2 md:px-6 md:py-3 text-sm md:text-base font-bold text-white hover:bg-blue-800">
+              Request Quote
+            </Link>
           </div>
-
-          {/* SEO Heading - Remains available after visual overlay disappears */}
-          <h2 className="sr-only">
-            Fueling Efficiency. Igniting Performance.
-          </h2>
-
         </section>
       </div>
 

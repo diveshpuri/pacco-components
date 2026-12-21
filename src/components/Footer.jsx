@@ -246,7 +246,7 @@ const Footer = () => {
                 <div className="w-2 h-2 bg-emerald-400 rounded-full mr-2.5"></div>
                 Plant & Office
               </h4>
-              <iframe
+              <iframe sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.747189767527!2d77.27974707533122!3d28.51725297572795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce14a499a5097%3A0xc48f86628e0e0150!2sMonto%20Motors%20Limited!5e0!3m2!1sen!2sin!4v1758618166269!5m2!1sen!2sin"
                 width="100%"
                 height="180"
