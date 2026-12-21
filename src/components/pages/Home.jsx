@@ -50,6 +50,7 @@ const Home = () => {
             onError={(e) => console.error("Video Load Error:", e)}
             className="w-full h-full object-cover object-bottom"
           >
+            <source src="/videos/banner-mobile.mp4" type="video/mp4" media="(max-width: 767px)" />
             <source src="/videos/banner.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
