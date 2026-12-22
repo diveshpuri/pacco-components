@@ -332,10 +332,6 @@ const Footer = () => {
         {/* Trademark */}
         <div className="bg-black py-2.5 text-center text-[10px] sm:text-[11px] text-gray-500 font-sans border-t border-slate-900 px-4">
           <p>
-            Monto Motors Ltd.® is a registered trademark. OEM logos and
-            component designations belong to their respective holders.
-          </p>
-          <p className="mt-1">
             Disclaimer: Trademark, Trademark and model numbers are used for product description purpose only!
           </p>
         </div>

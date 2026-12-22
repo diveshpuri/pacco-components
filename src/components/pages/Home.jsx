@@ -1,5 +1,5 @@
 
-import React, { useRef, useState, lazy, Suspense } from "react";
+import React, { useRef, useState, useEffect, lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import { FaVolumeMute, FaVolumeUp } from "react-icons/fa";
 
@@ -13,6 +13,13 @@ const Home = () => {
   const videoRef = useRef(null);
 
   const [isAudioPlaying, setIsAudioPlaying] = useState(false);
+  const [showBannerText, setShowBannerText] = useState(true);
+
+  // Hide the banner text after a few seconds; the video keeps playing
+  useEffect(() => {
+    const timer = setTimeout(() => setShowBannerText(false), 5000);
+    return () => clearTimeout(timer);
+  }, []);
 
   const toggleAudio = () => {
     if (videoRef.current) {
@@ -65,7 +72,7 @@ const Home = () => {
             {isAudioPlaying ? <FaVolumeUp /> : <FaVolumeMute />}
           </button>
 
-          <div className="absolute inset-0 flex flex-col justify-center items-center text-center px-4 bg-black/40 z-10">
+          <div className={`absolute inset-0 flex flex-col justify-center items-center text-center px-4 bg-black/40 z-10 transition-opacity duration-1000 ${showBannerText ? "opacity-100" : "opacity-0 pointer-events-none"}`}>
             <h1 className="text-white text-lg md:text-5xl font-extrabold mb-2 md:mb-4 drop-shadow-md">
               Fueling Efficiency. Igniting Performance.
             </h1>
