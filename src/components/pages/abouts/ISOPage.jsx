@@ -18,8 +18,8 @@ const ISOPage = () => {
             className="block cursor-pointer focus:outline-none"
           >
             <div className="w-32 h-44 md:w-60 md:h-80 bg-white rounded-lg shadow-lg border overflow-hidden flex items-center justify-center">
-              <img
-                src="/images/fm.jpg"
+              <img loading="lazy" decoding="async"
+                src="/images/fm.webp"
                 alt="ISO Certificate"
                 className="w-full h-full object-contain"
               />
@@ -48,8 +48,8 @@ const ISOPage = () => {
               </button>
 
               {/* Full Certificate */}
-              <img
-                src="/images/fm.jpg"
+              <img loading="lazy" decoding="async"
+                src="/images/fm.webp"
                 alt="ISO Certificate"
                 className="max-w-full max-h-[90vh] object-contain rounded-xl shadow-2xl border-4 border-white"
               />

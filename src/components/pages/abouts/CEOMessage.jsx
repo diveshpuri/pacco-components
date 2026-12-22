@@ -57,7 +57,7 @@ const CEOMessage = () => {
 
               <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-700 via-blue-900 to-indigo-800 z-10" />
 
-              <img
+              <img loading="lazy" decoding="async"
                 src="/images/Dinesh Tandon.jpeg"
                 alt="Dinesh Tandon - CEO of Monto Motors Limited"
                 className="w-full h-full min-h-[420px] object-cover object-top"

@@ -10,7 +10,7 @@ const categories = [
   },
   {
     title: "Sediment bowls",
-    image: "/images/sediment.png",
+    image: "/images/sediment.webp",
     link: "/products/sedimentbowls",
   },
 ];
@@ -38,7 +38,7 @@ const ThirddPage = () => {
             onClick={() => handleClick(category.link)}
           >
             <div className="p-4 rounded-xl border-2 border-blue-300 shadow-lg bg-white">
-              <img
+              <img loading="lazy" decoding="async"
                 src={category.image}
                 alt={category.title}
                 className="mx-auto object-contain h-52"

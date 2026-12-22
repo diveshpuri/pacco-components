@@ -59,7 +59,7 @@ const Webber = () => {
           {allProducts.map((product) => (
             <SwiperSlide key={product.id} className="flex justify-center">
               <div className="bg-white shadow-md rounded-lg p-6 flex flex-col items-center text-center hover:shadow-xl transition mx-auto">
-                <img
+                <img loading="lazy" decoding="async"
                   src={product.image}
                   alt={product.title}
                   className="h-72 w-auto object-contain mb-4"
@@ -78,7 +78,7 @@ const Webber = () => {
               key={product.id}
               className="bg-white shadow-md rounded-lg p-6 flex flex-col items-center text-center hover:shadow-xl transition mx-auto"
             >
-              <img
+              <img loading="lazy" decoding="async"
                 src={product.image}
                 alt={product.title}
                 className="h-72 w-auto object-contain mb-4"

@@ -81,8 +81,8 @@ const ThirdPage = () => {
         {/* Right Image */}
 <div className="relative w-full">
   <div className="relative overflow-hidden rounded-2xl ">
-    <img
-      src="/images/aboutrrr.jpeg"
+    <img loading="lazy" decoding="async"
+      src="/images/aboutrrr.webp"
       alt="Manufacturing Process"
       className="w-full h-auto min-h-[320px] lg:min-h-[440px] max-h-[520px] object-contain hover:scale-105 transition-transform duration-700"
     />

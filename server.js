@@ -1,6 +1,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
@@ -30,6 +31,8 @@ const mimeTypes = {
   '.woff2': 'font/woff2',
   '.ttf': 'font/ttf',
 };
+
+const gzipCache = new Map();
 
 const server = http.createServer((req, res) => {
   const urlPath = (req.url || '/').split('?')[0];
@@ -96,6 +99,20 @@ const server = http.createServer((req, res) => {
     });
     fs.createReadStream(filePath, { start, end }).pipe(res);
     return;
+  }
+
+  const compressible = ['.html', '.js', '.mjs', '.css', '.json', '.svg'].includes(ext);
+  if (compressible && /\bgzip\b/.test(req.headers['accept-encoding'] || '')) {
+    const key = `${filePath}:${stat.mtimeMs}`;
+    if (!gzipCache.has(key)) gzipCache.set(key, zlib.gzipSync(fs.readFileSync(filePath), { level: 6 }));
+    const body = gzipCache.get(key);
+    res.writeHead(200, {
+      'Content-Length': body.length,
+      'Content-Type': contentType,
+      'Content-Encoding': 'gzip',
+      'Vary': 'Accept-Encoding',
+    });
+    return res.end(req.method === 'HEAD' ? undefined : body);
   }
 
   res.writeHead(200, {

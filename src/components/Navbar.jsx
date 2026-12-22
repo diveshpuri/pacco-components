@@ -53,7 +53,9 @@ const Navbar = () => {
         >
           {/* Monto Logo */}
           <img
-            src="/images/logo.jpeg"
+            src="/images/logo.webp"
+            width="400"
+            height="373"
             alt="Monto Motors Ltd."
             className="h-6 md:h-8 w-auto object-contain"
           />
@@ -69,7 +71,9 @@ const Navbar = () => {
             {/* KPACCO Logo */}
             <div className="relative inline-flex items-center">
               <img
-                src="/images/kpacko.png"
+                src="/images/kpacko.webp"
+                width="400"
+                height="297"
                 alt="KPACCO"
                 className="h-7 md:h-9 w-auto object-contain"
               />

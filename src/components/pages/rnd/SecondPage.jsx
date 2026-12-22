@@ -14,7 +14,7 @@ const sectionData = [
       "Performance verification",
       "Pressure Testing",
     ],
-    image: "/images/testinggg.jpeg",
+    image: "/images/testinggg.webp",
   },
   {
     title: "Collaborative Innovation",
@@ -23,7 +23,7 @@ const sectionData = [
       "We collaborate closely with OEMs, Distributors, and aftermarket customers to develop products that meet specific technical, quality and performance ",
       "Customized product development based on customer drawings, samples, and technical specifications, ensuring reliable and application specific soloutions. ",
     ],
-    image: "/images/endddd.jpeg",
+    image: "/images/endddd.webp",
   },
   {
     title: "Impact & Value",
@@ -36,7 +36,7 @@ const sectionData = [
       "customer specific engineering soloutions",
       "Reliable Product Performance",
     ],
-    image: "/images/IMPACT.jpeg",
+    image: "/images/IMPACT.webp",
   },
 ];
 
