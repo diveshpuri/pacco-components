@@ -66,39 +66,11 @@ const Navbar = () => {
           </h1>
 
           {/* KPACCO + PACCO Logos */}
-          <div className="flex items-center gap-2 md:gap-3 shrink-0">
-
-            {/* KPACCO Logo */}
-            <div className="inline-flex items-start shrink-0">
-              <img
-                src="/images/kpacko.webp"
-                width="400"
-                height="297"
-                alt="KPACCO"
-                className="h-6 sm:h-7 md:h-9 w-auto object-contain"
-              />
-              <sup className="ml-0.5 text-[7px] md:text-[8px] font-bold text-blue-600 leading-none select-none">
-                ®
-              </sup>
-            </div>
-
-            {/* PACCO Logo — uncomment and add the correct src if you want PACCO shown separately */}
-            {/*
-            <div className="inline-flex items-start shrink-0">
-              <img
-                src="/images/pacco.webp"
-                width="400"
-                height="297"
-                alt="PACCO"
-                className="h-6 sm:h-7 md:h-9 w-auto object-contain"
-              />
-              <sup className="ml-0.5 text-[7px] md:text-[8px] font-bold text-red-600 leading-none select-none">
-                ®
-              </sup>
-            </div>
-            */}
-
-          </div>
+          <img
+            src="/images/kpacko.webp?v=3"
+            alt="PACCO & KPACCO"
+            className="h-[14px] sm:h-4 lg:h-6 w-auto object-contain shrink-0 self-center"
+          />
         </Link>
 
         {/* Desktop Navigation */}
