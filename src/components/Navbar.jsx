@@ -66,31 +66,37 @@ const Navbar = () => {
           </h1>
 
           {/* KPACCO + PACCO Logos */}
-          <div className="flex items-center gap-2 md:gap-3">
+          <div className="flex items-center gap-2 md:gap-3 shrink-0">
 
             {/* KPACCO Logo */}
-            <div className="relative inline-flex items-center">
+            <div className="inline-flex items-start shrink-0">
               <img
                 src="/images/kpacko.webp"
                 width="400"
                 height="297"
                 alt="KPACCO"
-                className="h-7 md:h-9 w-auto object-contain"
+                className="h-6 sm:h-7 md:h-9 w-auto object-contain"
               />
-
-              <span className="pointer-events-none absolute top-[1px] -right-[2px] text-[8px] md:text-[8px] font-bold text-blue-600">
+              <sup className="ml-0.5 text-[7px] md:text-[8px] font-bold text-blue-600 leading-none select-none">
                 ®
-              </span>
+              </sup>
             </div>
 
-            {/* PACCO Logo */}
-            <div className="relative inline-flex items-center">
-              
-
-              <span className="pointer-events-none absolute -top-2 right-[10px] text-[8px] md:text-[8px] font-bold text-red-600">
+            {/* PACCO Logo — uncomment and add the correct src if you want PACCO shown separately */}
+            {/*
+            <div className="inline-flex items-start shrink-0">
+              <img
+                src="/images/pacco.webp"
+                width="400"
+                height="297"
+                alt="PACCO"
+                className="h-6 sm:h-7 md:h-9 w-auto object-contain"
+              />
+              <sup className="ml-0.5 text-[7px] md:text-[8px] font-bold text-red-600 leading-none select-none">
                 ®
-              </span>
+              </sup>
             </div>
+            */}
 
           </div>
         </Link>
