@@ -1,6 +1,14 @@
 import React from "react";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar";
+import { AdminAuthProvider } from "./admin/AuthContext";
+import ProtectedRoute from "./admin/ProtectedRoute";
+import AdminLogin from "./admin/AdminLogin";
+import PagesList from "./admin/PagesList";
+import PageEditor from "./admin/PageEditor";
+import UsersPanel from "./admin/UsersPanel";
+import DynamicPage from "./components/pages/cms/DynamicPage";
+import PagesIndex from "./components/pages/cms/PagesIndex";
 import Dashboard from "./components/pages/Dashboard";
 import ProductDetail from "./components/pages/Products";
 import Home from "./components/pages/Home";
@@ -44,6 +52,55 @@ import Throttle from "./components/pages/product/Throttle";
 import Autorickshaws from "./components/pages/threewheeler.jsx/Autorickshawss";
 
 function App() {
+  const location = useLocation();
+  const isAdminRoute = location.pathname.startsWith("/admin");
+
+  // The admin section has its own layout (see AdminLayout) and doesn't need
+  // the public site's nav, WhatsApp button or footer. The auth check (a
+  // request to /api/auth/me) only runs for admin routes, so it isn't an
+  // extra request on every public page view.
+  if (isAdminRoute) {
+    return (
+      <AdminAuthProvider>
+        <Routes>
+          <Route path="/admin/login" element={<AdminLogin />} />
+          <Route
+            path="/admin"
+            element={
+              <ProtectedRoute>
+                <PagesList />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/admin/pages/new"
+            element={
+              <ProtectedRoute>
+                <PageEditor />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/admin/pages/:id/edit"
+            element={
+              <ProtectedRoute>
+                <PageEditor />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/admin/users"
+            element={
+              <ProtectedRoute>
+                <UsersPanel />
+              </ProtectedRoute>
+            }
+          />
+        </Routes>
+      </AdminAuthProvider>
+    );
+  }
+
   return (
     <div>
       <Navbar />
@@ -52,6 +109,8 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/pages" element={<PagesIndex />} />
+        <Route path="/pages/:slug" element={<DynamicPage />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/product/:id" element={<ProductDetail />} />
         <Route path="/about" element={<AboutUsMain />} />

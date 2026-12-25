@@ -4,6 +4,8 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { apiApp } from './server/api.js';
+import { UPLOADS_DIR } from './server/db.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.join(__dirname, 'dist');
@@ -55,6 +57,33 @@ const server = http.createServer((req, res) => {
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
   res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
   res.setHeader('Content-Security-Policy-Report-Only', "default-src 'self'; connect-src 'self' https://api.emailjs.com; frame-src https://www.google.com https://maps.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-ancestors 'self'");
+
+  // The CMS API (login, pages, uploads) is a separate Express app, kept
+  // out of the static file logic below so the existing caching,
+  // compression and range-request behavior for the built site is
+  // untouched. See server/api.js.
+  if (safePath.startsWith('/api/')) {
+    apiApp(req, res);
+    return;
+  }
+
+  // Uploaded images live on disk under public/uploads, outside the Vite
+  // build output, so they need their own (much simpler) static path.
+  if (safePath.startsWith('/uploads/')) {
+    const uploadPath = path.join(UPLOADS_DIR, safePath.slice('/uploads/'.length));
+    if (!uploadPath.startsWith(UPLOADS_DIR) || !fs.existsSync(uploadPath) || fs.statSync(uploadPath).isDirectory()) {
+      res.writeHead(404);
+      return res.end('Not Found');
+    }
+    const uploadExt = path.extname(uploadPath).toLowerCase();
+    res.writeHead(200, {
+      'Content-Type': mimeTypes[uploadExt] || 'application/octet-stream',
+      'Cache-Control': 'public, max-age=31536000, immutable',
+    });
+    if (req.method === 'HEAD') return res.end();
+    fs.createReadStream(uploadPath).pipe(res);
+    return;
+  }
 
   let filePath = path.join(distDir, safePath === '/' ? 'index.html' : safePath);
   if (!filePath.startsWith(distDir)) {
