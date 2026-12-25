@@ -67,7 +67,7 @@ const Van = () => {
           {carburetors.map((item) => (
             <SwiperSlide key={item.id}>
               <div className="bg-white shadow-md rounded-lg p-6 flex flex-col items-center text-center hover:shadow-xl transition">
-                <img
+                <img loading="lazy" decoding="async"
                   src={item.image}
                   alt={item.title}
                   className="h-72 w-auto object-contain mb-4"
@@ -98,7 +98,7 @@ const Van = () => {
               key={item.id}
               className="bg-white shadow-md rounded-lg p-6 flex flex-col items-center text-center hover:shadow-xl transition"
             >
-              <img
+              <img loading="lazy" decoding="async"
                 src={item.image}
                 alt={item.title}
                 className="h-72 w-auto object-contain mb-4"

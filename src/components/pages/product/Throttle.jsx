@@ -28,7 +28,7 @@ const ProductCard = ({ item }) => (
       
       {/* Image */}
       <div className="mb-6 w-full h-64 rounded-lg overflow-hidden flex items-center justify-center  ">
-        <img
+        <img loading="lazy" decoding="async"
           src={item.image}
           // alt={item.title}
           className="w-full h-full object-contain"

@@ -28,7 +28,7 @@ const sectionData = [
       "Advanced CAD/CAM software for product design, 3D modeling, tool development, and CNC programming.",
       "Advanced imported lab equipment for tool verification and repair.",
     ],
-    image: "/images/designtools.jpeg",
+    image: "/images/designtools.webp",
   },
   {
     title: "Die Casting & Moulding",
@@ -37,7 +37,7 @@ const sectionData = [
       "High Pressure die casting machines manufacture precision zinc and aluminium automotive components with excellent dimensional accuracy and surface finish.",
       "Nylon and rubber moulding for float chambers, diaphragms, and seals.",
     ],
-    image: "/images/diemodeling.png",
+    image: "/images/diemodeling.webp",
   },
   {
     title: "Machining",
@@ -47,7 +47,7 @@ const sectionData = [
       "CNC vertical milling centers for high-precision features.",
       "Swiss-type multi-spindle automatics and CNC turning centers for jets, needles, valves, and atomizers.",
     ],
-    image: "/images/machine.png",
+    image: "/images/machine.webp",
   },
   {
     title: "Press Shop",
@@ -56,7 +56,7 @@ const sectionData = [
       "Power presses manufacture precision sheet metal components, including floats, brackets, levers, and stamped parts.",
       "Manufacturing of fabricated sheet metal components TIG, MIG, projection, and spot welding for robust subassemblies.",
     ],
-    image: "/images/pressshop.jpeg",
+    image: "/images/pressshop.webp",
   },
   {
     title: "Assembly & Testing",
@@ -77,7 +77,7 @@ const sectionData = [
       "Dedicated calibration laboratory equipped with precision measuring instruments, for accurate inspection and calibration.",
       "Support for domestic and global buyers, suppliers, and aftermarket customers.",
     ],
-    image: "/images/qualityrnd.jpeg",
+    image: "/images/qualityrnd.webp",
   },
   {
     title: "Testing & Validation",
@@ -97,7 +97,7 @@ const sectionData = [
       "Profile and precision measurement equipment support detailed component verification.",
       "Continuous monitoring, inspection records, and process controls strengthen overall product quality.",
     ],
-    image: "/images/qualitycontrol.jpeg",
+    image: "/images/qualitycontrol.webp",
   },
 ];
 

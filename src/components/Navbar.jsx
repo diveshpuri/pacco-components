@@ -53,46 +53,28 @@ const Navbar = () => {
         >
           {/* Monto Logo */}
           <img
-            src="/images/logo.jpeg"
+            src="/images/logo.webp"
+            width="400"
+            height="373"
             alt="Monto Motors Ltd."
             className="h-6 md:h-8 w-auto object-contain"
           />
 
           {/* Company Name */}
-          <h1 className="text-[10px] sm:text-xs md:text-2xl font-extrabold text-blue-900 uppercase whitespace-nowrap">
+          <h1 className="text-[10px] sm:text-xs lg:text-2xl font-extrabold text-blue-900 uppercase whitespace-nowrap">
             MONTO MOTORS LIMITED
           </h1>
 
           {/* KPACCO + PACCO Logos */}
-          <div className="flex items-center gap-2 md:gap-3">
-
-            {/* KPACCO Logo */}
-            <div className="relative inline-flex items-center">
-              <img
-                src="/images/kpacko.png"
-                alt="KPACCO"
-                className="h-7 md:h-9 w-auto object-contain"
-              />
-
-              <span className="absolute top-[1px] -right-[2px] text-[8px] md:text-[8px] font-bold text-blue-600">
-                ®
-              </span>
-            </div>
-
-            {/* PACCO Logo */}
-            <div className="relative inline-flex items-center">
-              
-
-              <span className="absolute -top-2 right-[10px] text-[8px] md:text-[8px] font-bold text-red-600">
-                ®
-              </span>
-            </div>
-
-          </div>
+          <img
+            src="/images/kpacko.webp?v=3"
+            alt="PACCO & KPACCO"
+            className="h-[14px] sm:h-4 lg:h-6 w-auto object-contain shrink-0 self-center"
+          />
         </Link>
 
         {/* Desktop Navigation */}
-        <div className="hidden md:flex space-x-8 items-center text-sm md:text-base font-bold text-gray-800">
+        <div className="hidden lg:flex space-x-8 items-center text-sm md:text-base font-bold text-gray-800">
 
           <Link to="/" className="hover:text-blue-600 transition">
             Home
@@ -159,7 +141,7 @@ const Navbar = () => {
         </div>
 
         {/* Mobile Menu Button */}
-        <div className="md:hidden">
+        <div className="lg:hidden">
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="text-gray-800"
@@ -173,7 +155,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div className="bg-white px-6 py-4 flex flex-col space-y-3 md:hidden text-gray-800 text-sm font-medium shadow-lg animate-fade-in-down">
+        <div className="bg-white px-6 py-4 flex flex-col space-y-3 lg:hidden text-gray-800 text-sm font-medium shadow-lg animate-fade-in-down">
 
           <Link to="/" onClick={closeAllMenus}>
             Home

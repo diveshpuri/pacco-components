@@ -258,7 +258,7 @@ export default function ContactPage() {
         <div className="w-full md:w-1/2 flex flex-col justify-center items-center p-8 md:p-10 text-center space-y-7 bg-slate-50 border-t md:border-t-0 md:border-l border-gray-200">
 
           {/* Map */}
-          <iframe
+          <iframe loading="lazy" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.7471918481706!2d77.27745108125376!3d28.51725291314392!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce14a499a5097%3A0xc48f86628e0e0150!2sMonto%20Motors%20Limited!5e0!3m2!1sen!2sin!4v1758613236910!5m2!1sen!2sin"
             width="100%"
             height="360"

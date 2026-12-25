@@ -3,7 +3,7 @@ import React, { useState } from "react";
 const features = [
   {
     title: "Decades of Proven Expertise",
-    image: "/images/1974.jpeg",
+    image: "/images/1974.webp",
     points: [
       "Mr. Chand Mehta's experience 60+ years in niche. MML Founded in 1997",
       "Our Experience and cost-effective manufacturing set us apart.",
@@ -13,7 +13,7 @@ const features = [
   },
   {
     title: "Fully Integrated Manufacturing",
-    image: "/images/2.png",
+    image: "/images/2.webp",
     points: [
       "From tool design to final assembly, MML India controls every production step.",
       "Proprietary tool room with CAD, EDM, and CNC for rapid die and jig development",
@@ -30,7 +30,7 @@ const features = [
   },
   {
     title: "R&D & Customization",
-    image: "/images/6.png",
+    image: "/images/6.webp",
     points: [
       "Specialized R&D wing collaborates with clients",
       "Expertise spans prototype throttle bodies to bespoke designs",
@@ -39,7 +39,7 @@ const features = [
   },
   {
     title: "End-to-End Supply & Support",
-    image: "/images/3.png",
+    image: "/images/3.webp",
     points: [
       "Turnkey tooling, casting, machining, assembly & testing",
       "Flow bench & leak tester ensuring OEM specifications",

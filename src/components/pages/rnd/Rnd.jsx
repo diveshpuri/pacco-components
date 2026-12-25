@@ -33,7 +33,7 @@ const sectionData = [
       </>,
     ],
     image:
-      "/images/Conceptual.jpeg",
+      "/images/Conceptual.webp",
   },
   {
     title: "Rapid Prototyping & Tooling",
@@ -43,7 +43,7 @@ const sectionData = [
       "Prototype components are evaluated through Dimenisional inspection, functional testing and manufacturing feasibility before product release.",
     ],
     image:
-      "/images/Prototyping.jpeg",
+      "/images/Prototyping.webp",
   },
    
 ];

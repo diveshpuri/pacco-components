@@ -32,7 +32,7 @@ const Extra = () => {
           >
             {/* Image */}
             <div className="w-full h-56 flex items-center justify-center overflow-hidden rounded-lg mb-4">
-              <img
+              <img loading="lazy" decoding="async"
                 src={product.image}
                 alt={product.title}
                 className="object-contain h-full"

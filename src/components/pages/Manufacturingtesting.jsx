@@ -119,7 +119,7 @@ const Manufacturingtesting = () => {
 
               {/* Image */}
               <div className="flex-1">
-                <img
+                <img loading="lazy" decoding="async"
                   src={section.image}
                   alt={section.title}
                   className="w-full h-80 object-cover rounded-xl shadow-lg"

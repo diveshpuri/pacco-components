@@ -56,7 +56,7 @@ const ProductCard = ({ item }) => (
     {/* Image Container */}
     <div className="mb-4">
       <div className="w-full h-72  rounded-xl flex items-center justify-center overflow-hidden border border-gray-100">
-        <img
+        <img loading="lazy" decoding="async"
           src={item.image}
           alt={item.title}
           className="w-full h-full object-contain transition-transform duration-300 "

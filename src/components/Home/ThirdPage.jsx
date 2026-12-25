@@ -5,17 +5,17 @@ import { useNavigate } from "react-router-dom";
 const categories = [
   {
     title: "Carburetors",
-    image: "/images/carb.png",
+    image: "/images/carb.webp",
     link: "/products/carburetors",
   },
   {
     title: "Carburetors Rebuilding Kit",
-    image: "/images/rebuild.png",
+    image: "/images/rebuild.webp",
     link: "/products/carburetorsrebuildkit",
   },
   {
     title: "Fuel Management Systems",
-    image: "/images/FMS.png",
+    image: "/images/FMS.webp",
     link: "/products/fuel-management",
   },
 ];

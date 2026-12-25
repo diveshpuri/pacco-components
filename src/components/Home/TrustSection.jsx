@@ -157,7 +157,7 @@ const TrustSection = () => {
                 className="group relative rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 shadow-xs hover:shadow-xl transition-all duration-300"
               >
                 <div className="relative h-56 sm:h-64 overflow-hidden">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={item.image}
                     alt={item.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100"
@@ -185,7 +185,7 @@ const TrustSection = () => {
             {/* 6th Card: Location on MAP (As requested on Paper) */}
             <div className="relative rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 shadow-xs flex flex-col justify-between">
               <div className="relative h-56 sm:h-64 w-full">
-                <iframe
+                <iframe loading="lazy" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.7471918481706!2d77.27745108125376!3d28.51725291314392!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce14a499a5097%3A0xc48f86628e0e0150!2sMonto%20Motors%20Limited!5e0!3m2!1sen!2sin!4v1758613236910!5m2!1sen!2sin"
                   width="100%"
                   height="100%"
