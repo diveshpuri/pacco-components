@@ -8,8 +8,15 @@ import {
   CheckCircle2,
   Send,
 } from "lucide-react";
+import { usePageContent } from "../../hooks/usePageContent";
 
 export default function ContactPage() {
+  const cms = usePageContent("contact", {
+    heading: "Contact Us",
+    intro:
+      "Whether you require product information, engineering support, OEM development, or a customized quotation, our team is ready to assist you. Provide your details below to help our sales team understand your requirements and respond promptly.",
+    email: "info@paccocomponents.com",
+  });
   const initialFormData = {
     fullName: "",
     companyName: "",
@@ -80,14 +87,11 @@ export default function ContactPage() {
         {/* Left Side - Enquiry Form */}
         <div className="w-full md:w-1/2 p-8 md:p-10 flex flex-col justify-center">
           <h2 className="text-3xl md:text-4xl font-bold text-blue-600 mb-3">
-            Contact Us
+            {cms.heading}
           </h2>
 
           <p className="text-gray-600 mb-6 leading-relaxed text-sm">
-            Whether you require product information, engineering support, OEM
-            development, or a customized quotation, our team is ready to
-            assist you. Provide your details below to help our sales team
-            understand your requirements and respond promptly.
+            {cms.intro}
           </p>
 
           {/* Feedback Alerts */}

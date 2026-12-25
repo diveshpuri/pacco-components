@@ -6,6 +6,18 @@ import { Menu, X, ChevronDown } from "lucide-react";
 const Navbar = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [showProductsDropdown, setShowProductsDropdown] = useState(false);
+  const [dynamicChildPages, setDynamicChildPages] = useState([]);
+
+  useEffect(() => {
+    fetch("/api/site/nav")
+      .then((res) => (res.ok ? res.json() : []))
+      .then((items) => {
+        if (Array.isArray(items)) {
+          setDynamicChildPages(items.filter((i) => !i.isSystem));
+        }
+      })
+      .catch(() => {});
+  }, []);
 
   const toggleProductsDropdown = () => {
     setShowProductsDropdown((prev) => !prev);
@@ -121,6 +133,21 @@ const Navbar = () => {
                 >
                   Fuel Management Systems
                 </Link>
+
+                {dynamicChildPages
+                  .filter((p) =>
+                    ["carburetors", "carburetor-rebuild-kits", "fuel-management"].includes(p.section)
+                  )
+                  .map((p) => (
+                    <Link
+                      key={p.id}
+                      to={`/pages/${p.slug}`}
+                      onClick={closeAllMenus}
+                      className="block text-sm text-gray-600 pl-3 border-l-2 border-blue-100 hover:text-[#EE3939] transition"
+                    >
+                      {p.title}
+                    </Link>
+                  ))}
 
               </div>
             )}

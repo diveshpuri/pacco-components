@@ -35,8 +35,46 @@ db.exec(`
     body_html TEXT NOT NULL DEFAULT '',
     gallery TEXT NOT NULL DEFAULT '[]',
     status TEXT NOT NULL DEFAULT 'draft',
+    section TEXT NOT NULL DEFAULT 'general',
+    is_system INTEGER NOT NULL DEFAULT 0,
+    route_path TEXT,
+    parent_id INTEGER REFERENCES pages(id),
+    sort_order INTEGER NOT NULL DEFAULT 0,
+    page_type TEXT NOT NULL DEFAULT 'custom',
+    content_json TEXT NOT NULL DEFAULT '{}',
+    show_in_nav INTEGER NOT NULL DEFAULT 0,
     created_by INTEGER REFERENCES users(id),
     created_at TEXT NOT NULL DEFAULT (datetime('now')),
     updated_at TEXT NOT NULL DEFAULT (datetime('now'))
   );
 `);
+
+// Lightweight column migration for existing databases created before
+// hierarchy/system-page/structured-content support was added.
+const existingCols = new Set(
+  db.prepare('PRAGMA table_info(pages)').all().map((c) => c.name)
+);
+if (!existingCols.has('section')) {
+  db.exec("ALTER TABLE pages ADD COLUMN section TEXT NOT NULL DEFAULT 'general';");
+}
+if (!existingCols.has('is_system')) {
+  db.exec('ALTER TABLE pages ADD COLUMN is_system INTEGER NOT NULL DEFAULT 0;');
+}
+if (!existingCols.has('route_path')) {
+  db.exec('ALTER TABLE pages ADD COLUMN route_path TEXT;');
+}
+if (!existingCols.has('parent_id')) {
+  db.exec('ALTER TABLE pages ADD COLUMN parent_id INTEGER REFERENCES pages(id);');
+}
+if (!existingCols.has('sort_order')) {
+  db.exec('ALTER TABLE pages ADD COLUMN sort_order INTEGER NOT NULL DEFAULT 0;');
+}
+if (!existingCols.has('page_type')) {
+  db.exec("ALTER TABLE pages ADD COLUMN page_type TEXT NOT NULL DEFAULT 'custom';");
+}
+if (!existingCols.has('content_json')) {
+  db.exec("ALTER TABLE pages ADD COLUMN content_json TEXT NOT NULL DEFAULT '{}';");
+}
+if (!existingCols.has('show_in_nav')) {
+  db.exec('ALTER TABLE pages ADD COLUMN show_in_nav INTEGER NOT NULL DEFAULT 0;');
+}

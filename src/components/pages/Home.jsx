@@ -2,6 +2,7 @@
 import React, { useRef, useState, useEffect, lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import { FaVolumeMute, FaVolumeUp } from "react-icons/fa";
+import { usePageContent } from "../../hooks/usePageContent";
 
 // Below-the-fold components ko lazy load karein
 const AboutUs = lazy(() => import("../Home/AboutUs"));
@@ -9,7 +10,17 @@ const ThirdPage = lazy(() => import("./../Home/ThirdPage"));
 const WHySecond = lazy(() => import("../Home/WHySecond.jsx"));
 const FourthPage = lazy(() => import("../Home/FourthPage.jsx"));
 
+const HOME_FALLBACK = {
+  heroHeadline: "Fueling Efficiency. Igniting Performance.",
+  heroSubtitle:
+    "Manufacturing Precision-engineered automotive components for OEM, Tier-1 Suppliers, and global aftermarket customers.",
+  heroCtaLabel: "Request Quote",
+  heroCtaLink: "/contact",
+  heroPoster: "/images/hero-poster.jpg",
+};
+
 const Home = () => {
+  const cms = usePageContent("home", HOME_FALLBACK);
   const videoRef = useRef(null);
 
   const [isAudioPlaying, setIsAudioPlaying] = useState(false);
@@ -53,7 +64,7 @@ const Home = () => {
             muted
             playsInline
             preload="auto"
-            poster="/images/hero-poster.jpg"
+            poster={cms.heroPoster || "/images/hero-poster.jpg"}
             onError={(e) => console.error("Video Load Error:", e)}
             className="w-full h-full object-cover object-bottom"
           >
@@ -74,13 +85,13 @@ const Home = () => {
 
           <div className={`absolute inset-0 flex flex-col justify-center items-center text-center px-4 bg-black/40 z-10 transition-opacity duration-1000 ${showBannerText ? "opacity-100" : "opacity-0 pointer-events-none"}`}>
             <h1 className="text-white text-lg md:text-5xl font-extrabold mb-2 md:mb-4 drop-shadow-md">
-              Fueling Efficiency. Igniting Performance.
+              {cms.heroHeadline}
             </h1>
             <p className="hidden md:block text-white md:text-xl max-w-2xl mb-6">
-              Manufacturing Precision-engineered automotive components for OEM, Tier-1 Suppliers, and global aftermarket customers.
+              {cms.heroSubtitle}
             </p>
-            <Link to="/contact" className="rounded bg-blue-700 px-4 py-2 md:px-6 md:py-3 text-sm md:text-base font-bold text-white hover:bg-blue-800">
-              Request Quote
+            <Link to={cms.heroCtaLink || "/contact"} className="rounded bg-blue-700 px-4 py-2 md:px-6 md:py-3 text-sm md:text-base font-bold text-white hover:bg-blue-800">
+              {cms.heroCtaLabel || "Request Quote"}
             </Link>
           </div>
         </section>

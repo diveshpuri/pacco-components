@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usePageContent } from "../../../hooks/usePageContent";
 
 const productData = [
   {
@@ -83,7 +84,13 @@ const ProductCard = ({ item }) => {
 };
 
 const Carburetor = () => {
-  const firstThree = productData.slice(0, 4);
+  const cms = usePageContent("carburetors", {
+    heading: "Carburetors",
+    intro:
+      "Our carburetors integrate cutting-edge best-in-class, air-fuel mixing for four-wheelers, two-wheelers, three-wheelers, tractors, generators, and stationary engines.",
+    items: productData,
+  });
+  const firstThree = (cms.items && cms.items.length ? cms.items : productData).slice(0, 4);
 
   return (
     <section className="py-10 md:py-16 px-4 md:px-8 lg:px-12 bg-gray-50">
@@ -91,13 +98,11 @@ const Carburetor = () => {
         {/* Header */}
         <div className="text-center mb-12">
           <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-            Carburetors
+            {cms.heading}
           </h2>
           <div className="w-24 h-1 bg-blue-600 mx-auto mb-6"></div>
           <p className="text-gray-600 text-sm md:text-lg max-w-3xl mx-auto leading-relaxed">
-            Our carburetors integrate cutting-edge best-in-class, air-fuel
-            mixing for four-wheelers, two-wheelers, three-wheelers, tractors,
-            generators, and stationary engines.
+            {cms.intro}
           </p>
         </div>
 

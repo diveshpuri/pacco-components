@@ -42,6 +42,8 @@ export const api = {
 
   listPublicPages: () => request('/pages/public'),
   getPublicPage: (slug) => request(`/pages/public/${slug}`),
+  getSitePage: (slug) => request(`/site/page/${slug}`),
+  getSiteNav: () => request('/site/nav'),
 
   uploadFiles: (files) => {
     const form = new FormData();
